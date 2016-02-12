@@ -43,6 +43,12 @@ Box2D is designed to be portable, so I try to keep the C++ usage simple. Also, I
 
 The many ports of Box2D to other languages platforms shows that this strategy has been successful.
 
+##Can I use Box2D in a DLL?
+Box2D was not designed to be used in a DLL. You may have to change how static data is used to make this work.
+
+##Is Box2D thread-safe?
+No. Box2D will likely never be thread-safe. Box2D has a large API and trying to make such an API thread-safe would have a large performance and complexity impact.
+
 #Build Issues
 ##Why doesn't my code compile and/or link?
 
