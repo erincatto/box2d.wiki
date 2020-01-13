@@ -16,7 +16,7 @@ Erin Catto is the driving force behind Box2D, with various others supporting the
 
 # How do I get help?
 
-You should read the documentation and the rest of this FAQ first. Also, you should study the examples included in the source distribution. Then you can visit the [forums](http://box2d.org/forum/index.php) to ask any remaining questions.
+You should read the documentation and the rest of this FAQ first. Also, you should study the examples included in the source distribution. Then you can visit the [forums](https://www.reddit.com/r/box2d/) to ask any remaining questions.
 
 Please to not PM or email Erin Catto for support. It is best to ask questions in the forum so that everyone can benefit from the discussion.
 
@@ -24,7 +24,7 @@ Please to not PM or email Erin Catto for support. It is best to ask questions in
 
 ## Where is the official documentation?
 
-The manual is the best source of information, but many sources of documentation are available. The manual is included with the distribution and online here: http://box2d.org/documentation.html
+The manual is the best source of information, but many sources of documentation are available. The manual is included with the distribution and online here: https://github.com/erincatto/box2d/tree/master/docs
 
 ## Why isn't feature foo documented?
 
@@ -38,7 +38,7 @@ You should have a working knowledge of C++ before you use Box2D. You should unde
 
 ## Math and Physics
 
-You should have a basic knowledge of rigid bodies, force, torque, and impulses. If you come across a math or physics concept you don't understand, please read about it on Wikipedia. Visit this [page](http://box2d.org/downloads/) if you want a deeper knowledge of the algorithms used in Box2D.
+You should have a basic knowledge of rigid bodies, force, torque, and impulses. If you come across a math or physics concept you don't understand, please read about it on Wikipedia. Visit this [page](http://box2d.org/publications/) if you want a deeper knowledge of the algorithms used in Box2D.
 
 # API
 
@@ -111,8 +111,6 @@ Making a worms clone requires arbitrarily destructible terrain. This is beyond t
 ## Tile Based Environment
 
 Using many boxes for your terrain may not work well because box-like characters can get snagged on internal corners. A future update to Box2D should allow for smooth motion over edge chains. In general you should avoid using a rectangular character because collision tolerances will still lead to undesirable snagging.
-
-For more information see this post: http://box2d.org/forum/viewtopic.php?f=3&t=3048
 
 ## Asteroid Type Coordinate Systems
 
